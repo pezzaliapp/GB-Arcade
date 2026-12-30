@@ -1,4 +1,4 @@
-const CACHE = 'gb-arcade-v6';
+const CACHE = 'gb-arcade-v7';
 
 const ASSETS = [
   './',
